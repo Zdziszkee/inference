@@ -383,6 +383,7 @@ Negotiation levers: competing offers, level, equity refresh, start date, scope.
 *Books*
 - **Inference Engineering** - Philip Kiely - [baseten.co/inference-engineering](https://www.baseten.co/inference-engineering) - `Intermediate`. Free online book on serving LLMs in production: hardware, batching, latency/throughput. Start here for the inference-specific framing.
 - **Inference Engineering** - Iozzia & Martra - [free eBook](https://www.manning.com/books/inference-engineering) - `Intermediate`. Broader practitioner treatment.
+- **LLM Inference Handbook** - [handbook.modular.com](https://handbook.modular.com/) - `Intermediate`. Free online handbook from an inference-runtime team: prefill/decode, P/D disaggregation, GPU architecture fundamentals, kernel optimization, metrics.
 - **AI Systems Performance Engineering companion repo** - Chris Fregly - [github.com/cfregly/ai-performance-engineering](https://github.com/cfregly/ai-performance-engineering) - `Advanced`. Labs for GPU optimization, distributed training, inference scaling.
 
 *Courses*
