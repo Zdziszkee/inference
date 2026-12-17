@@ -1081,6 +1081,7 @@ Prepare 6-8 STAR stories: a hard performance win with numbers, a production inci
 | Resource | Link |
 |---|---|
 | Inference interview questions by topic | [inferenceinterviews.com/inference-interview-questions](https://inferenceinterviews.com/inference-interview-questions) |
+| StaffML - 9,530 ML-systems interview questions across 87 topics | [mlsysbook.ai/staffml/welcome](https://mlsysbook.ai/staffml/welcome/) |
 | 97 LLM inference interview questions | [techprep.app/blog/llm-inference-interview-questions](https://techprep.app/blog/llm-inference-interview-questions) |
 | 76 inference/serving/production questions | [llmprep.dev/topics/inference-serving-and-production](https://llmprep.dev/topics/inference-serving-and-production) |
 | 55 LLM inference and serving questions | [cloudsoftsol.com/blog/llm-inference-serving-interview-questions](https://cloudsoftsol.com/blog/llm-inference-serving-interview-questions) |
