@@ -147,6 +147,7 @@ Negotiation levers: competing offers, level, equity refresh, start date, scope.
 - **Computer Systems: A Programmer's Perspective (CS:APP)** - Bryant & O'Hallaron - [csapp.cs.cmu.edu](https://csapp.cs.cmu.edu) - `Intermediate`. Memory hierarchy, caching, concurrency, linking. Read the memory-hierarchy and concurrency chapters at minimum.
 - **Mathematics for Machine Learning** - Deisenroth, Faisal & Ong - [mml-book.github.io](https://mml-book.github.io) - `Beginner`. Free PDF; use as reference.
 - **CS61C** - UC Berkeley - [cs61c.org](https://cs61c.org) - computer organization, RISC-V, GPUs.
+- **CMU 15-213 Introduction to Computer Systems** - CMU - [cs.cmu.edu/~213](https://www.cs.cmu.edu/~213/) - the course behind CS:APP: memory hierarchy, caching, concurrency, linking.
 
 **Checkpoint**
 
@@ -180,6 +181,7 @@ Negotiation levers: competing offers, level, equity refresh, start date, scope.
 - **CS229 Machine Learning** - Stanford - [cs229.stanford.edu](https://cs229.stanford.edu) - math foundations.
 - **CS224N NLP with Deep Learning** - Stanford - [cs224n.stanford.edu](https://cs224n.stanford.edu) - transformers + NLP.
 - **Machine Learning** - Oxford - [cs.ox.ac.uk ML 2026-27](https://www.cs.ox.ac.uk/teaching/courses/2026-2027/ml/) - academic alternative.
+- **CMU 11-785 Introduction to Deep Learning** - CMU - [deeplearning.cs.cmu.edu](https://deeplearning.cs.cmu.edu/) - full lecture videos; one of the best academic DL course sequences.
 
 **Projects**
 
@@ -213,6 +215,7 @@ Negotiation levers: competing offers, level, equity refresh, start date, scope.
 
 *Courses*
 - **CS336 Language Modeling from Scratch** - Stanford - [cs336.stanford.edu](https://cs336.stanford.edu) - `Advanced`. Highest-signal LLM course; do the assignments.
+- **CMU 11-711 Advanced NLP / 11-667 Large Language Models** - CMU - [CMU course catalog](https://coursecatalog.web.cmu.edu/) - graduate LLM courses covering attention, training and inference (current listings in the catalog).
 - **Ahead of AI** - Sebastian Raschka - [magazine.sebastianraschka.com](https://magazine.sebastianraschka.com) - architecture comparisons and inference explainers.
 
 *Papers*
@@ -359,6 +362,7 @@ Negotiation levers: competing offers, level, equity refresh, start date, scope.
 
 *Course*
 - **MIT 6.5840/6.824 Distributed Systems** - MIT - [pdos.csail.mit.edu/6.824](https://pdos.csail.mit.edu/6.824) - labs (Raft, KV store, sharded KV) map directly onto serving control planes.
+- **CMU 15-440/640 Distributed Systems** - CMU - [cs.cmu.edu/~440](https://www.cs.cmu.edu/~440/) - the CMU counterpart; pair with 15-712 Advanced Operating and Distributed Systems for storage/consensus depth.
 
 **Checkpoint**
 
@@ -601,6 +605,7 @@ Negotiation levers: competing offers, level, equity refresh, start date, scope.
 - **Hamel Husain** - [hamel.dev](https://hamel.dev) - evals for deep-research/applied roles.
 - **Eugene Yan** - [eugeneyan.com](https://eugeneyan.com) - [LLM patterns](https://eugeneyan.com/writing/llm-patterns/).
 - **Open research collective blog** - [blog.eleuther.ai](https://blog.eleuther.ai) - open research depth.
+- **CMU 11-642 Search Engines** - CMU - [CMU course catalog](https://coursecatalog.web.cmu.edu/) - the classic IR course behind much of the retrieval vocabulary in [[#P. Retrieval, RAG, deep research and agents (24)]].
 
 **Papers**
 
